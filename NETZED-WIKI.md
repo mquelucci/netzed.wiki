@@ -15,7 +15,6 @@
 2. [**Python**](https://www.python.org/downloads/)
 3. [**Nmap**](https://nmap.org/download)
 
-
 ### Como devo instalar e usar?
 
 Descompacte a pasta em um diretório de fácil acesso, pois os _exports_ ficam nela em subpastas de acordo com a varredura feita (Ping ou TCP/UDP)
@@ -41,5 +40,9 @@ Após realizar a varredura, o Netzed tenta encontrar a pasta tcpudp_exports para
 **Antes de exportar, é solicitado ao usuário se ele deseja exportar!**
 
 A varredura **PING** apenas escaneia os hosts ativos na rede. O processo de exportação é o mesmo, porém feito na pasta **ping_exports**
+
+### Formatos de IP aceitos para varredura
+
+Você pode inserir o IP de uma rede, subrede ou host. Caso você use o ip de um host, será necessário utilizar a máscara 
 
 
