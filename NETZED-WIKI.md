@@ -41,15 +41,38 @@ Após realizar a varredura, o Netzed tenta encontrar a pasta tcpudp_exports para
 
 A varredura **PING** apenas escaneia os hosts ativos na rede. O processo de exportação é o mesmo, porém feito na pasta **ping_exports**
 
-### Formatos de IP aceitos para varredura
+### Endereços aceitos para varredura e metodologia de leitura
 
-Você pode inserir o IP de uma rede, subrede ou host. Caso você use o ip de um host, será necessário utilizar a máscara CIDR /32.
+**São aceitos apenas endereços IPv4 e máscaras CIDR**
 
-**Exemplos:**
+Um IPv4 válido é formado por 4 conjuntos numéricos conhecidos como **_octais_**, que variam entre 0 e 255 (0.0.0.0 até 255.255.255.255)
+
+**Exemplos de endereços válidos:**
 
 * 192.168.1.0/24
 * 192.168.1.128/25
 * 192.168.1.101/32
+
+O mecanismo do Netzed funciona da seguinte forma: "Ao escanear uma rede, o Netzed separa os hosts ativos dos inativos através de uma pré-varredura PING, para poupar tempo, e depois faz a varredura de portas TCP/UDP nesses hosts ativos"
+
+Caso não defina nenhuma máscara, o NMAP considera que o endereço de IP refere-se a um host. Se esse host estiver isolado da sua rede, seja numa outra subrede, seja numa VLAN, a varredura falhará (ou não o encontrará).
+
+Caso defina uma máscara de uma subrede, mas a estação que possui o Netzed não está nessa subrede e nem tem acesso, a varredura falhará.
+
+### Possíveis erros e como proceder
+
+1. Erro na varredura TCP/UDP ou PING
+   1. Interface de rede desconectada;
+   2. Rede alvo fora do alcance (subrede inacessível/problema nos dispositivos de interconexão);
+   3. Firewall de rede;
+2. Exportação impossibilitada! A pasta não existe ou não está acessível no diretório
+   1. Tente verificar se você possui acesso a essa pasta e se tem permissão de leitura e escrita;
+   2. Verifique o caminho do atalho (ele deve apontar para o diretório que contém essas pastas!);
+   3. Se as pastas não existirem, basta criar elas no mesmo diretório do executável (netzed.exe);
+3. "Executando varredura" travado
+   1. Provavelmente a máscara de rede/subrede está incorreta, ou a rede/host alvo estão inacessíveis, mas o NMAP ficará tentando varrer até ser interrompido. Use Ctrl + C para interromper o Netzed e inicie novamente;
+
+
 
 
 
