@@ -9,11 +9,15 @@
 > * **Integrado ao _NMAP_;**
 > * Interface terminal;
 
+***
+
 ### Requisitos mínimos
 
 1. **Windows 64bits (x86_64), com interface de rede ativa;**
 2. [**Python**](https://www.python.org/downloads/)
 3. [**Nmap**](https://nmap.org/download)
+
+***
 
 ### Como devo instalar e usar?
 
@@ -23,6 +27,8 @@ Sugiro realizar o seguinte procedimento:
 
 1. Descompacte a pasta na sua área de trabalho;
 2. Crie um atalho do executável "Netzed.exe" que está nessa pasta na sua área de trabalho;
+
+***
 
 ### Como funcionam as varreduras?
 
@@ -40,6 +46,8 @@ Após realizar a varredura, o Netzed tenta encontrar a pasta tcpudp_exports para
 **Antes de exportar, é solicitado ao usuário se ele deseja exportar!**
 
 A varredura **PING** apenas escaneia os hosts ativos na rede. O processo de exportação é o mesmo, porém feito na pasta **ping_exports**
+
+***
 
 ### Endereços aceitos para varredura e metodologia de leitura
 
@@ -60,6 +68,8 @@ Caso queira analisar um host, insira o IPv4 dele e a máscara deve ser /32 ou de
 **Se esse host estiver isolado da sua rede, seja numa outra subrede, seja numa VLAN, a varredura falhará (ou não o encontrará).**
 
 Caso defina uma máscara de uma subrede, mas a estação que possui o Netzed não está nessa subrede e nem tem acesso, a varredura falhará.
+
+***
 
 ### Possíveis erros e como proceder
 
