@@ -1,25 +1,20 @@
-# Introdução ao wiki
+# Introdução
 
-**Documentação oficial do Netzed, escrita por Matheus Quelucci, e apoiado pela comunidade**
-
-***
-## 2023.8.1.1
+**Documentação oficial do Netzed 2023.8.1.1, escrita por Matheus Quelucci, e apoiado pela comunidade**
 
 > * Desenvolvido em Agosto de 2023;
 > * **Integrado ao _NMAP_;**
 > * Interface terminal;
 
-***
-
-### Requisitos mínimos
+# Requisitos mínimos
 
 1. **Windows 64bits (x86_64), com interface de rede ativa;**
 2. [**Python**](https://www.python.org/downloads/)
 3. [**Nmap**](https://nmap.org/download)
 
-***
+#Instruções de Uso
 
-### Como devo instalar e usar?
+## Como devo instalar e usar?
 
 Descompacte a pasta em um diretório de fácil acesso, pois os _exports_ ficam nela em subpastas de acordo com a varredura feita (Ping ou TCP/UDP)
 
@@ -28,9 +23,7 @@ Sugiro realizar o seguinte procedimento:
 1. Descompacte a pasta na sua área de trabalho;
 2. Crie um atalho do executável "Netzed.exe" que está nessa pasta na sua área de trabalho;
 
-***
-
-### Como funcionam as varreduras?
+## Como funcionam as varreduras?
 
 A varredura **TCP/UDP** escaneia as portas TCP/UDP de cada host ativo encontrado na rede, ou seja, verifica o estado delas, os quais podem ser:
 
@@ -47,9 +40,7 @@ Após realizar a varredura, o Netzed tenta encontrar a pasta tcpudp_exports para
 
 A varredura **PING** apenas escaneia os hosts ativos na rede. O processo de exportação é o mesmo, porém feito na pasta **ping_exports**
 
-***
-
-### Endereços aceitos para varredura e metodologia de leitura
+## Endereços aceitos para varredura e metodologia de leitura
 
 **São aceitos apenas endereços IPv4 e máscaras CIDR**
 
@@ -69,9 +60,8 @@ Caso queira analisar um host, insira o IPv4 dele e a máscara deve ser /32 ou de
 
 Caso defina uma máscara de uma subrede, mas a estação que possui o Netzed não está nessa subrede e nem tem acesso, a varredura falhará.
 
-***
-
-### Possíveis erros e como proceder
+# Tratamento de erros
+## Possíveis erros e como proceder
 
 1. **Erro na varredura TCP/UDP ou PING**
    1. Interface de rede desconectada;
