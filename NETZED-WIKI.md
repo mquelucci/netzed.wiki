@@ -88,6 +88,8 @@ Caso defina uma máscara de uma subrede, mas a estação que possui o Netzed nã
    2. Firewall de rede;
    3. Não há nenhum host ativo na rede alvo, ou o host alvo está desligado;
 
+***
+
 
 
 
