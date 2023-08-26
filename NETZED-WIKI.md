@@ -30,7 +30,7 @@ A varredura **TCP/UDP** escaneia as portas TCP/UDP de cada host ativo encontrado
 
 * **Closed:** A porta está fechada e não responde a conexões.
 * **Open:** A porta está aberta e responde a conexões.
-* **Filtered:** A porta está bloqueada por um firewall ou filtro de pacotes, e o Nmap não conseguiu determinar se a porta está aberta ou fechada.
+* *.*Filtered:** A porta está bloqueada por um firewall ou filtro de pacotes, e o Nmap não conseguiu determinar se a porta está aberta ou fechada.
 * **Unfiltered:** A porta não pôde ser determinada como aberta ou fechada, mas o Nmap sabe que ela não está filtrada.
 * **Open|Filtered:**  O estado da porta não pode ser determinado com certeza, mas é possível que a porta esteja aberta ou filtrada.
 * **Closed|Filtered:**  O estado da porta não pode ser determinado com certeza, mas é possível que a porta esteja fechada ou filtrada.
@@ -43,6 +43,13 @@ A varredura **PING** apenas escaneia os hosts ativos na rede. O processo de expo
 
 ### Formatos de IP aceitos para varredura
 
-Você pode inserir o IP de uma rede, subrede ou host. Caso você use o ip de um host, será necessário utilizar a máscara 
+Você pode inserir o IP de uma rede, subrede ou host. Caso você use o ip de um host, será necessário utilizar a máscara CIDR /32.
+
+**Exemplos:**
+
+* 192.168.1.0/24
+* 192.168.1.128/25
+* 192.168.1.101/32
+
 
 
