@@ -62,7 +62,7 @@ Caso defina uma máscara de uma subrede, mas a estação que possui o Netzed nã
 
 # Tratamento de erros
 
-## Erro na varredura TCP/UDP ou PING**
+## Erro na varredura TCP/UDP ou PING
 1. Interface de rede desconectada;
 2. Rede alvo fora do alcance (subrede inacessível/problema nos dispositivos de interconexão);
 3. Firewall de rede;
