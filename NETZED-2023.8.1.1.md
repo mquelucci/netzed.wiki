@@ -61,22 +61,21 @@ Caso queira analisar um host, insira o IPv4 dele e a máscara deve ser /32 ou de
 Caso defina uma máscara de uma subrede, mas a estação que possui o Netzed não está nessa subrede e nem tem acesso, a varredura falhará.
 
 # Tratamento de erros
-## Possíveis erros e como proceder
 
-### Erro na varredura TCP/UDP ou PING**
+## Erro na varredura TCP/UDP ou PING**
 1. Interface de rede desconectada;
 2. Rede alvo fora do alcance (subrede inacessível/problema nos dispositivos de interconexão);
 3. Firewall de rede;
 
-### Exportação impossibilitada! A pasta não existe ou não está acessível no diretório**
+## Exportação impossibilitada! A pasta não existe ou não está acessível no diretório**
 1. Tente verificar se você possui acesso a essa pasta e se tem permissão de leitura e escrita;
 2. Verifique o caminho do atalho (ele deve apontar para o diretório que contém essas pastas!);
 3. Se as pastas não existirem, basta criar elas no mesmo diretório do executável (netzed.exe);
 
-### "Executando varredura" travado**
+## "Executando varredura" travado**
 1. Provavelmente a máscara de rede/subrede está incorreta, ou a rede/host alvo estão inacessíveis, mas o NMAP ficará tentando varrer até ser interrompido. Use Ctrl + C para interromper o Netzed e inicie novamente;
 
-### Exportação vazia
+## Exportação vazia
 1. Provavelmente algum parâmetro (endereço IP, máscara, portas TCP/UDP) não foram inseridos corretamente;
 2. Firewall de rede;
 3. Não há nenhum host ativo na rede alvo, ou o host alvo está desligado;
