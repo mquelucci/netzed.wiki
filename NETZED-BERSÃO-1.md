@@ -1,6 +1,8 @@
 # Introdução
 
-**Documentação oficial do Netzed 2023.8.1.1, escrita por Matheus Quelucci, e apoiado pela comunidade**
+**Este Wiki aborda a versão 2023.8.1.1**
+
+**Atualize caso possuir uma versão mais antiga**
 
 > * Desenvolvido em Agosto de 2023;
 > * **Integrado ao _NMAP_;**
