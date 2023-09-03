@@ -1,0 +1,5 @@
+# Introdução
+
+**O NETZED VERSÃO 2 ESTÁ PREVISTO PARA DESENVOLVIMENTO**
+
+**FASE ATUAL: _Desenvolvimento_**
