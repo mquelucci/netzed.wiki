@@ -38,3 +38,13 @@
 6. No final, caso dê tudo certo, um _pop-up_ vai perguntar se você deseja exportar imediatamente ou não. Caso clique em "No", os dados serão armazenados em _buffer_ para exportar posteriormente;
 
 **AVISO: O BUFFER SÓ ARMAZENA UMA VARREDURA! CASO FAÇA OUTRA, O BUFFER SERÁ SOBRESCRITO!**
+
+### Realizando uma varredura PING
+
+1. No painel de "Endereçamento", insira o endereço IP do _host_/_rede_ que você deseja escanear;
+2. Há duas opções referentes ao **Destino do endereço IP**: "Rede" e "Host";
+   2.1. Caso seja uma "Rede", insira a máscara de rede no campo "Máscara de rede" utilizando a _notação CIDR_;
+   2.2. Caso seja um "Host", a máscara será definida para "/32" e o campo será bloqueado. Não se preocupe, ao clicar em "Rede" ele é desbloqueado novamente;
+3. Para realizar a varredura, clique em "VARREDURA PING";
+4. Um **terminal** do _NMAP_ será aberto. **NÃO FECHE ELE!**;
+5. No final, caso dê tudo certo, um _pop-up_ vai perguntar se você deseja exportar imediatamente ou não. Caso clique em "No", os dados serão armazenados em _buffer_ para exportar posteriormente;
