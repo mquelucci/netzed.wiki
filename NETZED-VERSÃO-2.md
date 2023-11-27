@@ -1,8 +1,6 @@
 # Introdução
 
-**Este é a documentação oficial da _versão 2_ do _NETZED_**
-
-**Versão em produção: 2023.9.1.2**
+**Documentação oficial da _versão 2023.11.2.2_ do _NETZED_**
 
 ## Funcionalidades
 
@@ -12,7 +10,8 @@
 4. Validação de portas TCP e UDP para varredura;
 5. Validação de caminho de exportação;
 6. Personalização das portas TCP/UDP e dos caminhos de exportação;
-7. **Buffer único para varreduras**, possibilitando exportação posterior;
+7. Personalização do _timeout_ e da **intensidade** da varredura;
+8. **Buffer único para varreduras**, possibilitando exportação posterior;
 
 ## Primeiros passos
 
@@ -20,7 +19,7 @@
 
 1. Certifique-se que a máquina possui o [Python 3](https://www.python.org/downloads/) e o [NMAP](https://nmap.org/download.html) instalados;
 2. Ao baixar o pacote compactado do NETZED versão 2, você deve descompactá-lo em um diretório de fácil acesso;
-3. Abra a pasta descompactada e crie um atalho do executável na sua área de trabalho;
+3. Abra a pasta descompactada e crie um atalho do executável _netzed.exe_ na sua área de trabalho;
 4. Inicialmente, os diretórios de exportação estão como "_NO PATH DEFINED_". Portanto, vamos defini-los:
    1. Clique em "PESQUISAR", ao lado da caixa de texto para o TCP/UDP;
    2. Uma janela de seleção de pasta será aberta. Selecione a pasta que você deseja que o NETZED exporte as varreduras TCP/UDP;
